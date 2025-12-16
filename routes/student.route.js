@@ -11,9 +11,9 @@ router.get('/getstu', studentController.getStudents);
 router.get('/:id', studentController.getStudentById);
 
 // update a student
-// router.patch();
+router.patch('/:id', studentController.editStudentById);
 
 // delete a student
-// router.delete();
+router.delete('/:id', studentController.deleteStudentById);
 
 module.exports = router;

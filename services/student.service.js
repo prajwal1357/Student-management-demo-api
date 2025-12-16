@@ -19,3 +19,11 @@ exports.getStudents = async (query) => {
 exports.getStudentById = async (id) =>{
   return await Student.findById(id).populate("profile courses")
 }
+
+exports.editStudentById = async (id, data) =>{
+  return await Student.findByIdAndUpdate(id, data)
+}
+
+exports.deleteStudentById = async (id) => {
+  return await Student.findByIdAndDelete(id);
+};
